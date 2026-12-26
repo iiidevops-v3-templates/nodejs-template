@@ -1,0 +1,15 @@
+{
+  "include": ["src", "tests"],
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "target": "esnext",
+    "module": "nodenext",
+    "types": ["node"],
+    "skipLibCheck": true,
+    // Node.js runs the .ts files itself and only removes the types
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true
+  }
+}

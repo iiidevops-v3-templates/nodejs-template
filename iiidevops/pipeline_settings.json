@@ -1,0 +1,5 @@
+{
+    "name": "Node.js Template",
+    "description": "A small Node.js API with Fastify and TypeScript to start from: a health check, an example endpoint, tests and a Dockerfile.",
+    "arguments": []
+}

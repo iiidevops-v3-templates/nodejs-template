@@ -1,0 +1,12 @@
+test::nodejs:
+  stage: test
+  image: node:26-alpine
+  needs: [] # does not wait for the scans
+  script:
+    - npm ci
+    - npm run check
+    - node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=junit.xml
+  artifacts:
+    when: always
+    reports:
+      junit: junit.xml
